@@ -1,0 +1,239 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfolio | Menna Ahmed - Architect</title>
+    <link rel="stylesheet" href="css/normalize.css">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600;700&family=Playfair+Display:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+</head>
+<body>
+    <header class="header">
+        <div class="container">
+            <a href="index.html" class="logo">Menna Ahmed</a>
+            <nav class="main-nav">
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="about.html">About</a></li>
+                    <li><a href="portfolio.html" class="active">Portfolio</a></li>
+                    <li><a href="blog.html">Blog</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+            </nav>
+            <button class="hamburger" aria-label="Menu">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </div>
+    </header>
+
+    <main>
+        <section class="page-hero">
+            <div class="container">
+                <h1>Portfolio</h1>
+                <p>A selection of my architectural projects and designs</p>
+            </div>
+        </section>
+
+        <section class="portfolio-section">
+            <div class="container">
+                <div class="portfolio-filter">
+                    <button class="filter-btn active" data-filter="all">All Projects</button>
+                    <button class="filter-btn" data-filter="residential">Residential</button>
+                    <button class="filter-btn" data-filter="commercial">Commercial</button>
+                    <button class="filter-btn" data-filter="landscape">Landscape</button>
+                    <button class="filter-btn" data-filter="interior">Interior</button>
+                </div>
+
+                <div class="portfolio-grid">
+                    <!-- Project 1 -->
+                    <div class="portfolio-item" data-category="residential">
+                        <div class="portfolio-card">
+                            <img src="images/projects/image1.jpg" alt="Urban Residence">
+                            <div class="portfolio-overlay">
+                                <h3>Urban Residence</h3>
+                                <p>Modern living in the heart of the city</p>
+                                <a href="#project1" class="btn-outline">View Details</a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Project 2 -->
+                    <div class="portfolio-item" data-category="residential,landscape">
+                        <div class="portfolio-card">
+                            <img src="images/projects/image2.jpg" alt="Coastal Retreat">
+                            <div class="portfolio-overlay">
+                                <h3>Coastal Retreat</h3>
+                                <p>Harmony with nature</p>
+                                <a href="#project2" class="btn-outline">View Details</a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Project 3 -->
+                    <div class="portfolio-item" data-category="commercial">
+                        <div class="portfolio-card">
+                            <img src="images/projects/image3.jpg" alt="Cultural Center">
+                            <div class="portfolio-overlay">
+                                <h3>Cultural Center</h3>
+                                <p>Community space for art and learning</p>
+                                <a href="#project3" class="btn-outline">View Details</a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Project 4 -->
+                    <div class="portfolio-item" data-category="commercial,interior">
+                        <div class="portfolio-card">
+                            <img src="images/projects/image4.jpg" alt="Office Complex">
+                            <div class="portfolio-overlay">
+                                <h3>Office Complex</h3>
+                                <p>Innovative workspace design</p>
+                                <a href="#project4" class="btn-outline">View Details</a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Project 5 -->
+                    <div class="portfolio-item" data-category="landscape">
+                        <div class="portfolio-card">
+                            <img src="images/projects/image5.jpg" alt="Public Park">
+                            <div class="portfolio-overlay">
+                                <h3>Public Park</h3>
+                                <p>Urban green space redesign</p>
+                                <a href="#project5" class="btn-outline">View Details</a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Project 6 -->
+                    <div class="portfolio-item" data-category="interior">
+                        <div class="portfolio-card">
+                            <img src="images/projects/image6.jpg" alt="Luxury Apartment">
+                            <div class="portfolio-overlay">
+                                <h3>Luxury Apartment</h3>
+                                <p>High-end residential interior</p>
+                                <a href="#project6" class="btn-outline">View Details</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Project Details Modals -->
+        <div class="project-modal" id="project1">
+            <div class="modal-content">
+                <button class="close-modal">&times;</button>
+                <div class="modal-grid">
+                    <div class="modal-images">
+                        <div class="main-image">
+                            <img src="images/projects/image1.jpg" alt="Urban Residence Main View">
+                        </div>
+                        <div class="thumbnail-grid">
+                            <img src="images/projects/image1-2.jpg" alt="Urban Residence View 2">
+                            <img src="images/projects/image1-3.jpg" alt="Urban Residence View 3">
+                            <img src="images/projects/image1-4.jpg" alt="Urban Residence View 4">
+                        </div>
+                    </div>
+                    <div class="modal-info">
+                        <h2>Urban Residence</h2>
+                        <div class="project-meta">
+                            <span><i class="fas fa-calendar-alt"></i> 2022</span>
+                            <span><i class="fas fa-map-marker-alt"></i> Istanbul, Turkey</span>
+                            <span><i class="fas fa-tags"></i> Residential, Modern</span>
+                        </div>
+                        <p>This urban residence project redefines city living with its innovative use of space and natural light. Designed for a young professional couple, the home features open living areas, a rooftop garden, and sustainable materials throughout.</p>
+                        <p>The challenge was to create a sense of spaciousness on a narrow urban lot. The solution involved a central light well that brings natural light deep into the plan, while the material palette of exposed concrete and warm wood creates a contemporary yet inviting atmosphere.</p>
+                        <h3>Project Details</h3>
+                        <ul>
+                            <li><strong>Area:</strong> 180 sqm</li>
+                            <li><strong>Status:</strong> Completed 2022</li>
+                            <li><strong>Materials:</strong> Concrete, Glass, Reclaimed Wood</li>
+                            <li><strong>Features:</strong> Rooftop Garden, Solar Panels, Smart Home System</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="project-modal" id="project2">
+            <div class="modal-content">
+                <button class="close-modal">&times;</button>
+                <div class="modal-grid">
+                    <div class="modal-images">
+                        <div class="main-image">
+                            <img src="images/projects/image2.jpg" alt="Coastal Retreat Main View">
+                        </div>
+                        <div class="thumbnail-grid">
+                            <img src="images/projects/image2-2.jpg" alt="Coastal Retreat View 2">
+                            <img src="images/projects/image2-3.jpg" alt="Coastal Retreat View 3">
+                            <img src="images/projects/image2-4.jpg" alt="Coastal Retreat View 4">
+                        </div>
+                    </div>
+                    <div class="modal-info">
+                        <h2>Coastal Retreat</h2>
+                        <div class="project-meta">
+                            <span><i class="fas fa-calendar-alt"></i> 2021</span>
+                            <span><i class="fas fa-map-marker-alt"></i> Mediterranean Coast, Egypt</span>
+                            <span><i class="fas fa-tags"></i> Residential, Landscape</span>
+                        </div>
+                        <p>This coastal retreat harmonizes with its natural surroundings while providing modern comforts. The design takes inspiration from traditional coastal architecture while incorporating contemporary elements.</p>
+                        <p>The property features a series of interconnected pavilions that follow the natural contours of the site, minimizing environmental impact. Native vegetation was preserved and incorporated into the landscape design, creating a seamless transition between built and natural environments.</p>
+                        <h3>Project Details</h3>
+                        <ul>
+                            <li><strong>Area:</strong> 350 sqm (building), 1200 sqm (landscape)</li>
+                            <li><strong>Status:</strong> Completed 2021</li>
+                            <li><strong>Materials:</strong> Local Stone, Teak Wood, Thatched Roofing</li>
+                            <li><strong>Features:</strong> Infinity Pool, Outdoor Living Spaces, Natural Ventilation System</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Additional project modals would follow the same pattern -->
+    </main>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-about">
+                    <h3>Menna Ahmed</h3>
+                    <p>Architect & Designer creating meaningful spaces that inspire and function.</p>
+                </div>
+                <div class="footer-links">
+                    <h3>Quick Links</h3>
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="about.html">About</a></li>
+                        <li><a href="portfolio.html">Portfolio</a></li>
+                        <li><a href="blog.html">Blog</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="footer-contact">
+                    <h3>Connect</h3>
+                    <ul class="social-links">
+                        <li><a href="#"><i class="fab fa-linkedin"></i></a></li>
+                        <li><a href="#"><i class="fab fa-instagram"></i></a></li>
+                        <li><a href="#"><i class="fab fa-twitter"></i></a></li>
+                        <li><a href="#"><i class="fab fa-behance"></i></a></li>
+                    </ul>
+                    <p><a href="mailto:hello@xyarchitect.com">hello@xyarchitect.com</a></p>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2023 Menna Ahmed. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+</body>
+</html>
